@@ -1,0 +1,3 @@
+Financial risk management involves identifying and mitigating potential losses in investment portfolios.
+Market volatility refers to the rate at which asset prices increase or decrease.
+Derivatives are financial instruments whose value depends on an underlying asset.

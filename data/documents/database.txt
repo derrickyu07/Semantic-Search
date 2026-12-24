@@ -1,0 +1,3 @@
+SQL databases store data in structured tables with relationships between them.
+NoSQL databases like MongoDB store unstructured or semi-structured data as documents.
+Database indexing improves query performance by creating efficient data lookup structures.
